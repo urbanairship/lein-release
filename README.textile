@@ -1,3 +1,5 @@
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Flein-release.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Flein-release?ref=badge_shield)
+
 h1. Leiningen Release Plug-in
 
 The release plug-in automatically manages your project's version string and deploys the built artifact for you.  Note that your project must follow the maven conventions for version strings in order for lein-release to operate: http://mojo.codehaus.org/versions-maven-plugin/version-rules.html
@@ -125,3 +127,7 @@ h1. License
 Copyright (C) Relay Network LLC
 
 Distributed under the Eclipse Public License, the same as Clojure.
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Flein-release.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Flein-release?ref=badge_large)
